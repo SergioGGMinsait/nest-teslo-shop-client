@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, night;
+}
+@layer base {
+  @font-face {
+  font-family: "Montserrat";
+  src: url("/assets/fonts/montserrat_alternates/MontserratAlternates-Medium.ttf") format("truetype");
+  }
+}
+/* @font-face {
+  font-family: montserrat;
+  src: url("/assets/fonts/montserrat-medium/Montserrat-Medium.ttf") format("truetype");
+} */
+
+/* @theme {
+  --font-montserrat: "Montserrat", sans-serif;
+} */
